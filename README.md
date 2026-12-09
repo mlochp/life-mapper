@@ -1,10 +1,17 @@
-# Life Mapper (prototype v1)
+# Life Mapper (prototype v2)
+
+Static site (HTML, CSS, JS). No build step for GitHub Pages.
+
+## Test
+- **GitHub Pages:** upload this folder, Settings > Pages > `main` / root, open `https://<user>.github.io/<repo>/`.
+- **Locally:** `python3 -m http.server` then http://localhost:8000. Double-clicking `index.html` also works because `js/data.js` is a fallback copy of `data/*.json`; run `python3 tools/build_data.py` after editing any JSON.
+- **Login link:** edit `LOGIN_REDIRECT` in `js/config.js` (any relative path in the repo). Login is a mock: any non-empty username and password works.
 
 ## What to try
 1. Dashboard > switch **Profile** (Marina, Jordan) and **View as** (individual, parent, school, employer, government). Panels and private fields change per audience.
 2. Dashboard > edit **Life context** (money pressure, hours, adjustments). Capacity and fit change; skill scores do not.
 3. Skill tree page > click nodes to see supporting evidence. Add evidence from `samples/` (transcript CSV, certificate JSON, Open Badge-style JSON, or plain text) and watch skills and roles unlock.
-4. Paths > compare two roles: the skills and education you already have for each role (with the evidence behind them), what you still need, supports for your situation, and AI outlook with pivots. No hypothetical stories or timelines are shown.
+4. Paths > compare two roles: story, path, proof, training, fit with your context, and AI outlook with pivots.
 
 ## Data (edit these)
 - `data/skill_tree.json` skills and careers (your role_paths tree, plus 3 skills and 3 movement roles).
