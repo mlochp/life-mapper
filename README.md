@@ -11,7 +11,7 @@ Static site (HTML, CSS, JS). No build step for GitHub Pages.
 1. Dashboard > switch **Profile** (Marina, Jordan) and **View as** (individual, parent, school, employer, government). Panels and private fields change per audience.
 2. Dashboard > edit **Life context** (money pressure, hours, adjustments). Capacity and fit change; skill scores do not.
 3. Skill tree page > click nodes to see supporting evidence. Add evidence from `samples/` (transcript CSV, certificate JSON, Open Badge-style JSON, or plain text) and watch skills and roles unlock.
-4. Paths > compare two roles: story, path, proof, training, fit with your context, and AI outlook with pivots.
+4. Paths > compare two roles: the skills and education you already have for each role (with the evidence behind them), what you still need, supports for your situation, and AI outlook with pivots. No hypothetical stories or timelines are shown.
 
 ## Data (edit these)
 - `data/skill_tree.json` skills and careers (your role_paths tree, plus 3 skills and 3 movement roles).

@@ -67,3 +67,4 @@ textarea{width:100%;min-height:70px}
 .ev{border-bottom:1px solid #333;padding:.5rem 0;font-size:.85rem}
 .note{font-size:.78rem;color:var(--mut)}ul.t{padding-left:1.1rem;margin:.3rem 0}
 .card .sm{display:block;font-size:.7rem;margin-top:.3rem;color:var(--mut)}
+ol.t{padding-left:1.2rem;margin:.3rem 0}ol.t li{margin:.4rem 0}
