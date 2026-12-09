@@ -1,11 +1,4 @@
-# Life Mapper (prototype v2)
-
-Static site (HTML, CSS, JS). No build step for GitHub Pages.
-
-## Test
-- **GitHub Pages:** upload this folder, Settings > Pages > `main` / root, open `https://<user>.github.io/<repo>/`.
-- **Locally:** `python3 -m http.server` then http://localhost:8000. Double-clicking `index.html` also works because `js/data.js` is a fallback copy of `data/*.json`; run `python3 tools/build_data.py` after editing any JSON.
-- **Login link:** edit `LOGIN_REDIRECT` in `js/config.js` (any relative path in the repo). Login is a mock: any non-empty username and password works.
+# Life Mapper (prototype v1)
 
 ## What to try
 1. Dashboard > switch **Profile** (Marina, Jordan) and **View as** (individual, parent, school, employer, government). Panels and private fields change per audience.
