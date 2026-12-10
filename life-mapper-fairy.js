@@ -2,8 +2,6 @@
  * Life Mapper fairy helper
  * A small pixel fairy that flutters around the page pointing out what to do next.
  *
- * Drop-in: <script src="life-mapper-fairy.js" defer></script>   (before </body>, on any page)
- *
  * - Click her: she says "Hey pay attention!", pops away, and reappears next to
  *   something useful with a tip.
  * - She flies to a form field when you focus it, and to a field that fails validation.
