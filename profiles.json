@@ -1,0 +1,512 @@
+{
+ "profiles": [
+  {
+   "id": "marina",
+   "name": "Marina Perez",
+   "age": "Adult learner",
+   "root": "D&D",
+   "adjacent": [
+    "il",
+    "gd",
+    "ve",
+    "ux",
+    "cw",
+    "mi"
+   ],
+   "labels": [
+    "Creatively adjacent paths",
+    "Outside creative"
+   ],
+   "details": "Marina is finishing an accounting degree while building a creative writing practice. Eight years of running D&D campaigns taught her story structure, planning and managing a table of people.",
+   "context": {
+    "finance": "mid",
+    "hours": 15,
+    "limits": [],
+    "notes": ""
+   },
+   "evidence": [
+    {
+     "id": "m1",
+     "type": "transcript",
+     "title": "Accounting degree (final year)",
+     "issuer": "State University",
+     "verified": true,
+     "skills": [
+      "es",
+      "sp",
+      "da"
+     ],
+     "progress": 0.9
+    },
+    {
+     "id": "m2",
+     "type": "transcript",
+     "title": "Creative writing degree (first year)",
+     "issuer": "State University",
+     "verified": true,
+     "skills": [
+      "wr",
+      "st"
+     ],
+     "progress": 0.3
+    },
+    {
+     "id": "m3",
+     "type": "certificate",
+     "title": "Communications certificate",
+     "issuer": "City College",
+     "verified": true,
+     "skills": [
+      "cc",
+      "pp",
+      "wr"
+     ],
+     "progress": 0.55
+    },
+    {
+     "id": "m4",
+     "type": "digital",
+     "title": "Branding badge",
+     "issuer": "Open badge",
+     "verified": true,
+     "skills": [
+      "br"
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "digital",
+     "title": "Life drawing badge",
+     "issuer": "Open badge",
+     "verified": true,
+     "skills": [
+      "sk",
+      "an"
+     ]
+    },
+    {
+     "id": "m6",
+     "type": "digital",
+     "title": "Cycling badge",
+     "issuer": "Open badge",
+     "verified": true,
+     "skills": []
+    },
+    {
+     "id": "m7",
+     "type": "digital",
+     "title": "Coding badge",
+     "issuer": "Open badge",
+     "verified": true,
+     "skills": [
+      "sc",
+      "lg"
+     ]
+    },
+    {
+     "id": "m8",
+     "type": "digital",
+     "title": "First aid badge",
+     "issuer": "Red Cross",
+     "verified": true,
+     "skills": [
+      "sa"
+     ]
+    },
+    {
+     "id": "m9",
+     "type": "digital",
+     "title": "CPR badge",
+     "issuer": "Red Cross",
+     "verified": true,
+     "skills": [
+      "sa"
+     ]
+    },
+    {
+     "id": "m10",
+     "type": "digital",
+     "title": "QA badge",
+     "issuer": "Open badge",
+     "verified": true,
+     "skills": [
+      "qa"
+     ]
+    },
+    {
+     "id": "m11",
+     "type": "digital",
+     "title": "Public speaking badge",
+     "issuer": "Open badge",
+     "verified": true,
+     "skills": [
+      "pp"
+     ]
+    },
+    {
+     "id": "m12",
+     "type": "self",
+     "title": "D&D game master for 8 years: campaign planning, story arcs, running a table",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "st",
+      "wr",
+      "sb",
+      "es",
+      "pr"
+     ]
+    },
+    {
+     "id": "m13",
+     "type": "self",
+     "title": "Daily journaling since 2016",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "wr"
+     ]
+    }
+   ],
+   "rootDesc": "Running tabletop campaigns. This is Marina\u2019s starting skill.",
+   "flow": "Journaling",
+   "flowDesc": "Writing things down regularly. It follows on from D&D in the tree."
+  },
+  {
+   "id": "jordan",
+   "name": "Jordan Hale",
+   "age": "17",
+   "root": "Artistic gymnastics",
+   "adjacent": [
+    "co",
+    "pt",
+    "ch"
+   ],
+   "labels": [
+    "Close to your craft",
+    "A different direction"
+   ],
+   "details": "Jordan trained full time on a national junior squad until a knee injury ended competitive gymnastics. Family income dropped when sponsorship stopped. Years of elite training built skills that coaching, rehab and performance work all need.",
+   "context": {
+    "finance": "high",
+    "hours": 20,
+    "limits": [
+     "impact",
+     "stand"
+    ],
+    "notes": "Knee reconstruction. Cleared for school, not for high-impact work."
+   },
+   "evidence": [
+    {
+     "id": "j1",
+     "type": "transcript",
+     "title": "Secondary school transcript: Biology A, PE A",
+     "issuer": "Hillcrest High",
+     "verified": true,
+     "skills": [
+      "an",
+      "lg"
+     ]
+    },
+    {
+     "id": "j2",
+     "type": "reference",
+     "title": "National junior squad record, 6 years",
+     "issuer": "National Gymnastics Federation",
+     "verified": true,
+     "skills": [
+      "dr",
+      "pu",
+      "ti"
+     ]
+    },
+    {
+     "id": "j3",
+     "type": "digital",
+     "title": "Level 1 coaching badge",
+     "issuer": "Gymnastics Coaching Scheme",
+     "verified": true,
+     "skills": [
+      "mt"
+     ]
+    },
+    {
+     "id": "j4",
+     "type": "certificate",
+     "title": "First aid and CPR certificate",
+     "issuer": "St John",
+     "verified": true,
+     "skills": [
+      "sa"
+     ]
+    },
+    {
+     "id": "j5",
+     "type": "reference",
+     "title": "Club letter: assisted the junior squad for 2 years",
+     "issuer": "Metro Gymnastics Club",
+     "verified": true,
+     "skills": [
+      "mt",
+      "pp"
+     ]
+    },
+    {
+     "id": "j6",
+     "type": "self",
+     "title": "Team captain: ran warm-ups and team talks",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "pr",
+      "pp"
+     ]
+    },
+    {
+     "id": "j7",
+     "type": "self",
+     "title": "Planned my own training blocks and recovery",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "es",
+      "dr"
+     ]
+    }
+   ],
+   "rootDesc": "Years of full-time artistic gymnastics training and competition."
+  },
+  {
+   "id": "pelhart",
+   "name": "Pelhart Leter",
+   "age": "Retired, returning to work",
+   "root": "Selling scientific equipment",
+   "rootDesc": "Selling technical products to laboratories and institutions.",
+   "adjacent": [
+    "ts",
+    "bk",
+    "am",
+    "pc"
+   ],
+   "labels": [
+    "Builds on your career",
+    "Other directions for this stage of life"
+   ],
+   "details": "Pelhart retired after a career selling scientific equipment and holds a finance degree. He is well read, enjoys carpentry, and is looking for a new job that suits the stage of life he is in now.",
+   "context": {
+    "finance": "mid",
+    "hours": 20,
+    "limits": [],
+    "notes": "Sample placeholders. Edit hours, supports and money pressure to match the real situation."
+   },
+   "evidence": [
+    {
+     "id": "p1",
+     "type": "transcript",
+     "title": "Finance degree",
+     "issuer": "University",
+     "verified": true,
+     "skills": [
+      "es",
+      "sp",
+      "da"
+     ],
+     "progress": 1
+    },
+    {
+     "id": "p2",
+     "type": "self",
+     "title": "Career selling scientific equipment",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "sn",
+      "tk",
+      "cc",
+      "pp"
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "self",
+     "title": "Carpentry as a long-running interest",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "mk",
+      "es"
+     ]
+    },
+    {
+     "id": "p4",
+     "type": "self",
+     "title": "Wide, regular reading",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "rs",
+      "wr"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mya",
+   "name": "Mya Loch",
+   "age": "Adult",
+   "root": "Hairdressing",
+   "rootDesc": "One of the first jobs in a long, varied work history that started at a young age.",
+   "adjacent": [
+    "gd",
+    "ux",
+    "pm",
+    "bo",
+    "cw",
+    "ve"
+   ],
+   "labels": [
+    "Builds on your work history",
+    "Other directions, including animal care"
+   ],
+   "details": "Mya has worked since a young age: hairdressing, liquor sales, profit and loss, advertising and website design and copywriting, product design, product marketing and branding. She studied 3D animation and general design principles, loves animals, and has volunteered with rescue and veterinary services. She is working out her next step.",
+   "context": {
+    "finance": "mid",
+    "hours": 25,
+    "limits": [],
+    "notes": "Sample placeholders. Edit hours, supports and money pressure to match the real situation."
+   },
+   "evidence": [
+    {
+     "id": "y1",
+     "type": "self",
+     "title": "Hairdressing",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "mk",
+      "cc"
+     ]
+    },
+    {
+     "id": "y2",
+     "type": "self",
+     "title": "Liquor sales",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "sn",
+      "cc"
+     ]
+    },
+    {
+     "id": "y3",
+     "type": "self",
+     "title": "Profit and loss responsibility",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "es",
+      "sp",
+      "da"
+     ]
+    },
+    {
+     "id": "y4",
+     "type": "self",
+     "title": "Advertisement design and copywriting",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "br",
+      "wr",
+      "cd"
+     ]
+    },
+    {
+     "id": "y5",
+     "type": "self",
+     "title": "Website design and copywriting",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "ui",
+      "wr",
+      "br",
+      "cd"
+     ]
+    },
+    {
+     "id": "y6",
+     "type": "self",
+     "title": "Product design",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "cd",
+      "pr"
+     ]
+    },
+    {
+     "id": "y7",
+     "type": "self",
+     "title": "Product marketing and branding",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "br",
+      "sn",
+      "wr"
+     ]
+    },
+    {
+     "id": "y8",
+     "type": "transcript",
+     "title": "3D animation study",
+     "issuer": "Education provider",
+     "verified": true,
+     "skills": [
+      "m3",
+      "ti",
+      "cd",
+      "sk"
+     ]
+    },
+    {
+     "id": "y9",
+     "type": "transcript",
+     "title": "General design principles study",
+     "issuer": "Education provider",
+     "verified": true,
+     "skills": [
+      "cd",
+      "br",
+      "sk"
+     ]
+    },
+    {
+     "id": "y10",
+     "type": "self",
+     "title": "Animal rescue volunteering",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "ac",
+      "sa"
+     ]
+    },
+    {
+     "id": "y11",
+     "type": "self",
+     "title": "Veterinary volunteering",
+     "issuer": "Self-declared",
+     "verified": false,
+     "skills": [
+      "ac",
+      "sa",
+      "cc"
+     ]
+    }
+   ]
+  }
+ ]
+}

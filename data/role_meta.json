@@ -39,7 +39,12 @@
   "br": "a",
   "m3": "a",
   "ui": "a",
-  "da": "a"
+  "da": "a",
+  "sn": "h",
+  "ac": "h",
+  "mk": "h",
+  "rs": "a",
+  "tk": "a"
  },
  "kw": {
   "sk": "sketch|drawing|illustrat|life draw",
@@ -65,7 +70,12 @@
   "da": "data|statistic|report|analytic|account",
   "dr": "disciplin|national|elite|athlet|squad|gymnast",
   "pu": "compet|perform|pressure|final|championship|national",
-  "sa": "first aid|cpr|safety|risk|spotting"
+  "sa": "first aid|cpr|safety|risk|spotting",
+  "sn": "sales|negotiat|retail|liquor|selling",
+  "tk": "scientific|equipment|laborator|instrument",
+  "mk": "carpent|wood|craft|repair|hairdress",
+  "rs": "research|well read|reading|library",
+  "ac": "animal|vet\\b|veterinar|rescue|shelter"
  },
  "roles": {
   "il": {
@@ -345,6 +355,117 @@
     [
      "co",
      "ve"
+    ]
+   ]
+  },
+  "ts": {
+   "d": [
+    "travel",
+    "public"
+   ],
+   "ai": [
+    45,
+    "lead research and proposal drafts",
+    "relationships, trust and technical judgement",
+    "Learn CRM and AI proposal tools while keeping the relationship central.",
+    [
+     "am",
+     "pc"
+    ]
+   ]
+  },
+  "wi": {
+   "d": [
+    "stand",
+    "public"
+   ],
+   "ai": [
+    15,
+    "design drafts and cut lists",
+    "hands-on technique, safety and teaching",
+    "Learn CAD basics and digital woodworking tools.",
+    [
+     "tt",
+     "cad"
+    ]
+   ]
+  },
+  "li": {
+   "d": [
+    "stand",
+    "public"
+   ],
+   "ai": [
+    55,
+    "cataloguing and search",
+    "helping people, curation and judgement",
+    "Learn digital archiving and AI-assisted search.",
+    [
+     "tt",
+     "am"
+    ]
+   ]
+  },
+  "pm": {
+   "d": [
+    "screen"
+   ],
+   "ai": [
+    65,
+    "copy variants, campaign drafts and reporting",
+    "positioning, strategy and customer insight",
+    "Move from creating assets to owning positioning and measurement.",
+    [
+     "gd",
+     "am"
+    ]
+   ]
+  },
+  "vt": {
+   "d": [
+    "stand",
+    "public"
+   ],
+   "ai": [
+    10,
+    "record keeping and appointment booking",
+    "hands-on animal care and calming owners",
+    "Learn practice-management software.",
+    [
+     "rc",
+     "tt"
+    ]
+   ]
+  },
+  "rc": {
+   "d": [
+    "stand",
+    "travel",
+    "public"
+   ],
+   "ai": [
+    30,
+    "scheduling and donor emails",
+    "animal welfare decisions and volunteer leadership",
+    "Learn volunteer-management and fundraising tools.",
+    [
+     "vt",
+     "pc"
+    ]
+   ]
+  },
+  "bo": {
+   "d": [
+    "public"
+   ],
+   "ai": [
+    40,
+    "admin, marketing copy and bookkeeping",
+    "customer relationships, taste and judgement",
+    "Use AI for admin and marketing and keep relationships central.",
+    [
+     "pm",
+     "bk"
     ]
    ]
   }

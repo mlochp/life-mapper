@@ -1,0 +1,720 @@
+{
+ "meta": {
+  "name": "Life Mapper skill tree",
+  "version": 2,
+  "description": "Skill tree and careers adapted from the animator example. Skills are unlocked by evidence, not by parent order; parents only show a natural learning route.",
+  "caveat": "Links between skills and careers are the author's judgement, not job market data. Some roles need a certificate or credential on top of the skills."
+ },
+ "rules": {
+  "root": "anim",
+  "skill_unlock": "A skill counts once it has evidence behind it (transcript, certificate, digital achievement, reference or self-declared). Parents show a learning route only.",
+  "skill_removal": "Removing a skill also removes any descendant that no longer has an unlocked parent.",
+  "career_unlock": "A career is unlocked when every skill in its requires list is unlocked.",
+  "career_progress": "Progress is the number of required skills unlocked, out of the total required."
+ },
+ "branches": {
+  "start": {
+   "name": "Starting point",
+   "colour": "#D85A30"
+  },
+  "creative": {
+   "name": "Creative",
+   "colour": "#7F77DD"
+  },
+  "technical": {
+   "name": "Technical",
+   "colour": "#639922"
+  },
+  "people": {
+   "name": "People and production",
+   "colour": "#BA7517"
+  }
+ },
+ "groups": {
+  "creative_adjacent": {
+   "name": "Creative-adjacent roles",
+   "description": "Still use art, story, or timing skills."
+  },
+  "outside_creative": {
+   "name": "Outside creative work",
+   "description": "Different industries where animator skills still count. Some need extra training."
+  }
+ },
+ "skills": [
+  {
+   "id": "anim",
+   "name": "Animation",
+   "branch": "start",
+   "description": "Your starting skill. Everything else grows from here.",
+   "parents": [],
+   "layout": {
+    "level": 0,
+    "x_percent": 48
+   }
+  },
+  {
+   "id": "sk",
+   "name": "Sketching",
+   "branch": "creative",
+   "description": "Fast drawing from life and imagination.",
+   "parents": [
+    "anim"
+   ],
+   "layout": {
+    "level": 1,
+    "x_percent": 8
+   }
+  },
+  {
+   "id": "st",
+   "name": "Storytelling",
+   "branch": "creative",
+   "description": "Setting up and paying off a moment.",
+   "parents": [
+    "anim"
+   ],
+   "layout": {
+    "level": 1,
+    "x_percent": 24
+   }
+  },
+  {
+   "id": "ti",
+   "name": "Timing and rhythm",
+   "branch": "creative",
+   "description": "Feeling how long a beat, move, or cut should last.",
+   "parents": [
+    "anim"
+   ],
+   "layout": {
+    "level": 1,
+    "x_percent": 40
+   }
+  },
+  {
+   "id": "lg",
+   "name": "Logic and tools",
+   "branch": "technical",
+   "description": "Learning software fast and breaking problems into steps.",
+   "parents": [
+    "anim"
+   ],
+   "layout": {
+    "level": 1,
+    "x_percent": 56
+   }
+  },
+  {
+   "id": "pr",
+   "name": "Production sense",
+   "branch": "people",
+   "description": "Working in a team to deadlines and feedback.",
+   "parents": [
+    "anim"
+   ],
+   "layout": {
+    "level": 1,
+    "x_percent": 72
+   }
+  },
+  {
+   "id": "cd",
+   "name": "Character design",
+   "branch": "creative",
+   "description": "Shape and colour that express personality.",
+   "parents": [
+    "sk"
+   ],
+   "layout": {
+    "level": 2,
+    "x_percent": 8
+   }
+  },
+  {
+   "id": "an",
+   "name": "Anatomy and form",
+   "branch": "creative",
+   "description": "How bodies and objects are built and how they move.",
+   "parents": [
+    "sk"
+   ],
+   "layout": {
+    "level": 2,
+    "x_percent": 24
+   }
+  },
+  {
+   "id": "sb",
+   "name": "Storyboarding",
+   "branch": "creative",
+   "description": "Planning a story as a sequence of panels.",
+   "parents": [
+    "st",
+    "sk"
+   ],
+   "layout": {
+    "level": 2,
+    "x_percent": 40
+   }
+  },
+  {
+   "id": "ed",
+   "name": "Editing and pacing",
+   "branch": "creative",
+   "description": "Cutting for clarity and impact.",
+   "parents": [
+    "ti",
+    "st"
+   ],
+   "layout": {
+    "level": 2,
+    "x_percent": 56
+   }
+  },
+  {
+   "id": "sc",
+   "name": "Scripting",
+   "branch": "technical",
+   "description": "Python or similar to automate tedious work.",
+   "parents": [
+    "lg"
+   ],
+   "layout": {
+    "level": 2,
+    "x_percent": 72
+   }
+  },
+  {
+   "id": "es",
+   "name": "Estimating and planning",
+   "branch": "people",
+   "description": "Knowing how long work takes and planning around it.",
+   "parents": [
+    "pr"
+   ],
+   "layout": {
+    "level": 2,
+    "x_percent": 88
+   }
+  },
+  {
+   "id": "br",
+   "name": "Branding and layout",
+   "branch": "creative",
+   "description": "Turning a look into logos, packaging, and style guides.",
+   "parents": [
+    "cd"
+   ],
+   "layout": {
+    "level": 3,
+    "x_percent": 8
+   }
+  },
+  {
+   "id": "m3",
+   "name": "3D modelling",
+   "branch": "technical",
+   "description": "Building objects in 3D for animation, products, or print.",
+   "parents": [
+    "an"
+   ],
+   "layout": {
+    "level": 3,
+    "x_percent": 24
+   }
+  },
+  {
+   "id": "wr",
+   "name": "Writing and copy",
+   "branch": "creative",
+   "description": "Scripts, captions, and clear short-form writing.",
+   "parents": [
+    "sb"
+   ],
+   "layout": {
+    "level": 3,
+    "x_percent": 40
+   }
+  },
+  {
+   "id": "ui",
+   "name": "Interface motion",
+   "branch": "creative",
+   "description": "Motion that makes apps and websites feel clear.",
+   "parents": [
+    "ed"
+   ],
+   "layout": {
+    "level": 3,
+    "x_percent": 56
+   }
+  },
+  {
+   "id": "qa",
+   "name": "Testing and debugging",
+   "branch": "technical",
+   "description": "Finding what breaks and explaining why.",
+   "parents": [
+    "sc"
+   ],
+   "layout": {
+    "level": 3,
+    "x_percent": 72
+   }
+  },
+  {
+   "id": "sp",
+   "name": "Spreadsheets and records",
+   "branch": "technical",
+   "description": "Tracking numbers, files, and versions accurately.",
+   "parents": [
+    "es",
+    "sc"
+   ],
+   "layout": {
+    "level": 3,
+    "x_percent": 88
+   }
+  },
+  {
+   "id": "pp",
+   "name": "Presenting and pitching",
+   "branch": "people",
+   "description": "Selling an idea with visuals and words.",
+   "parents": [
+    "wr",
+    "br"
+   ],
+   "layout": {
+    "level": 4,
+    "x_percent": 24
+   }
+  },
+  {
+   "id": "mt",
+   "name": "Mentoring and teaching",
+   "branch": "people",
+   "description": "Explaining a skill so others can use it.",
+   "parents": [
+    "pp"
+   ],
+   "layout": {
+    "level": 4,
+    "x_percent": 40
+   }
+  },
+  {
+   "id": "cc",
+   "name": "Client relations",
+   "branch": "people",
+   "description": "Turning vague feedback into clear next steps.",
+   "parents": [
+    "es"
+   ],
+   "layout": {
+    "level": 4,
+    "x_percent": 72
+   }
+  },
+  {
+   "id": "da",
+   "name": "Data and reporting",
+   "branch": "technical",
+   "description": "Summarising numbers into clear answers.",
+   "parents": [
+    "sp"
+   ],
+   "layout": {
+    "level": 4,
+    "x_percent": 88
+   }
+  },
+  {
+   "id": "dr",
+   "name": "Discipline and routines",
+   "branch": "people",
+   "description": "Showing up and training consistently over years.",
+   "parents": [
+    "anim"
+   ],
+   "layout": {
+    "level": 1,
+    "x_percent": 90
+   }
+  },
+  {
+   "id": "sa",
+   "name": "Safety and risk awareness",
+   "branch": "people",
+   "description": "Spotting hazards and acting calmly, including first aid.",
+   "parents": [
+    "an",
+    "dr"
+   ],
+   "layout": {
+    "level": 4,
+    "x_percent": 8
+   }
+  },
+  {
+   "id": "pu",
+   "name": "Performing under pressure",
+   "branch": "people",
+   "description": "Staying steady when it counts, in front of others.",
+   "parents": [
+    "ti",
+    "dr"
+   ],
+   "layout": {
+    "level": 4,
+    "x_percent": 56
+   }
+  },
+  {
+   "id": "ac",
+   "name": "Animal care and handling",
+   "branch": "people",
+   "description": "Caring for and handling animals safely.",
+   "parents": [
+    "sa",
+    "an"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 10
+   }
+  },
+  {
+   "id": "mk",
+   "name": "Hands-on craft and repair",
+   "branch": "creative",
+   "description": "Making, building and repairing by hand, such as woodwork or hairdressing.",
+   "parents": [
+    "ed",
+    "an"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 30
+   }
+  },
+  {
+   "id": "rs",
+   "name": "Research and reading",
+   "branch": "creative",
+   "description": "Reading widely, researching and drawing conclusions.",
+   "parents": [
+    "wr"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 50
+   }
+  },
+  {
+   "id": "tk",
+   "name": "Technical product knowledge",
+   "branch": "technical",
+   "description": "Understanding technical products well enough to explain and advise.",
+   "parents": [
+    "lg",
+    "da"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 70
+   }
+  },
+  {
+   "id": "sn",
+   "name": "Sales and negotiation",
+   "branch": "people",
+   "description": "Selling, negotiating and holding long relationships with buyers.",
+   "parents": [
+    "cc",
+    "pp"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 90
+   }
+  }
+ ],
+ "careers": [
+  {
+   "id": "il",
+   "name": "Illustrator or concept artist",
+   "group": "creative_adjacent",
+   "requires": [
+    "sk",
+    "cd",
+    "an"
+   ],
+   "first_step": "Build a portfolio of finished pieces, not sketches."
+  },
+  {
+   "id": "gd",
+   "name": "Graphic or brand designer",
+   "group": "creative_adjacent",
+   "requires": [
+    "br",
+    "cd",
+    "pp"
+   ],
+   "first_step": "Learn Figma or Illustrator and design a few small brand kits."
+  },
+  {
+   "id": "ve",
+   "name": "Video editor",
+   "group": "creative_adjacent",
+   "requires": [
+    "ed",
+    "sb",
+    "ti"
+   ],
+   "first_step": "Cut short pieces from public footage and learn an editing tool."
+  },
+  {
+   "id": "ux",
+   "name": "UX or motion designer",
+   "group": "creative_adjacent",
+   "requires": [
+    "ui",
+    "ed",
+    "ti"
+   ],
+   "first_step": "Make interface micro-interaction case studies."
+  },
+  {
+   "id": "cw",
+   "name": "Copywriter or content creator",
+   "group": "creative_adjacent",
+   "requires": [
+    "wr",
+    "sb",
+    "st"
+   ],
+   "first_step": "Publish short scripts or explainers to show range."
+  },
+  {
+   "id": "mi",
+   "name": "Medical or technical illustrator",
+   "group": "creative_adjacent",
+   "requires": [
+    "an",
+    "m3",
+    "sk"
+   ],
+   "first_step": "Pair your drawing with a subject area and an expert reviewer."
+  },
+  {
+   "id": "sw",
+   "name": "Software developer",
+   "group": "outside_creative",
+   "requires": [
+    "sc",
+    "qa",
+    "lg"
+   ],
+   "first_step": "Most employers want a coding course plus small projects you can show."
+  },
+  {
+   "id": "qt",
+   "name": "QA or game tester",
+   "group": "outside_creative",
+   "requires": [
+    "qa",
+    "lg"
+   ],
+   "first_step": "Often an entry point. Build a sample bug report."
+  },
+  {
+   "id": "cad",
+   "name": "CAD or product design technician",
+   "group": "outside_creative",
+   "requires": [
+    "m3",
+    "an",
+    "lg"
+   ],
+   "first_step": "Learn a CAD tool such as Fusion 360. Short certificates exist."
+  },
+  {
+   "id": "dn",
+   "name": "Data analyst",
+   "group": "outside_creative",
+   "requires": [
+    "sp",
+    "da",
+    "lg"
+   ],
+   "first_step": "Learn SQL and a charting tool. Use animation work as data-story samples."
+  },
+  {
+   "id": "pc",
+   "name": "Project coordinator or producer",
+   "group": "outside_creative",
+   "requires": [
+    "es",
+    "cc",
+    "pr"
+   ],
+   "first_step": "Ask to coordinate a small project. A project management certificate helps."
+  },
+  {
+   "id": "am",
+   "name": "Account or customer success manager",
+   "group": "outside_creative",
+   "requires": [
+    "cc",
+    "pp",
+    "pr"
+   ],
+   "first_step": "Client-facing roles value turning vague notes into action."
+  },
+  {
+   "id": "tt",
+   "name": "Teacher or trainer",
+   "group": "outside_creative",
+   "requires": [
+    "mt",
+    "pp",
+    "st"
+   ],
+   "first_step": "Some roles need a teaching credential. Software training often does not."
+  },
+  {
+   "id": "bk",
+   "name": "Bookkeeper or accountant",
+   "group": "outside_creative",
+   "requires": [
+    "sp",
+    "da",
+    "es"
+   ],
+   "first_step": "Needs a bookkeeping certificate or an accounting qualification."
+  },
+  {
+   "id": "it",
+   "name": "Technical support specialist",
+   "group": "outside_creative",
+   "requires": [
+    "qa",
+    "cc",
+    "lg"
+   ],
+   "first_step": "Help-desk roles hire for troubleshooting and patience. An IT certificate helps."
+  },
+  {
+   "id": "co",
+   "name": "Sports or movement coach",
+   "group": "movement",
+   "requires": [
+    "mt",
+    "sa",
+    "an"
+   ],
+   "first_step": "Assist at a local club and complete a coaching badge."
+  },
+  {
+   "id": "pt",
+   "name": "Physio or sports therapy assistant",
+   "group": "movement",
+   "requires": [
+    "an",
+    "sa",
+    "cc"
+   ],
+   "first_step": "Volunteer at a clinic or club and shadow a physio."
+  },
+  {
+   "id": "ch",
+   "name": "Choreographer or movement director",
+   "group": "movement",
+   "requires": [
+    "ti",
+    "st",
+    "pu"
+   ],
+   "first_step": "Stage two short pieces for a school or community group."
+  },
+  {
+   "id": "ts",
+   "name": "Technical or scientific sales specialist",
+   "group": "other",
+   "requires": [
+    "sn",
+    "tk",
+    "cc"
+   ],
+   "first_step": "Ask an equipment supplier about part-time or consulting sales roles."
+  },
+  {
+   "id": "wi",
+   "name": "Woodwork or craft workshop leader",
+   "group": "other",
+   "requires": [
+    "mk",
+    "es",
+    "pp"
+   ],
+   "first_step": "Offer to run a one-off session at a community workshop."
+  },
+  {
+   "id": "li",
+   "name": "Library, museum or archive assistant",
+   "group": "other",
+   "requires": [
+    "rs",
+    "wr",
+    "cc"
+   ],
+   "first_step": "Volunteer at a local library, museum or archive."
+  },
+  {
+   "id": "pm",
+   "name": "Product marketing specialist",
+   "group": "other",
+   "requires": [
+    "br",
+    "wr",
+    "sn"
+   ],
+   "first_step": "Write a positioning brief for a product you know well."
+  },
+  {
+   "id": "vt",
+   "name": "Veterinary or animal care assistant",
+   "group": "other",
+   "requires": [
+    "ac",
+    "sa",
+    "cc"
+   ],
+   "first_step": "Ask a local clinic or rescue about assistant openings and certificates."
+  },
+  {
+   "id": "rc",
+   "name": "Rescue or shelter coordinator",
+   "group": "other",
+   "requires": [
+    "ac",
+    "pr",
+    "es"
+   ],
+   "first_step": "Offer to coordinate a volunteer roster at a rescue you already support."
+  },
+  {
+   "id": "bo",
+   "name": "Small business owner",
+   "group": "other",
+   "requires": [
+    "es",
+    "sn",
+    "br"
+   ],
+   "first_step": "Draft a one-page plan and test it with a first customer."
+  }
+ ],
+ "presets": {}
+}

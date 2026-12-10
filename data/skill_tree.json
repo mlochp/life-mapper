@@ -369,6 +369,75 @@
     "level": 4,
     "x_percent": 56
    }
+  },
+  {
+   "id": "ac",
+   "name": "Animal care and handling",
+   "branch": "people",
+   "description": "Caring for and handling animals safely.",
+   "parents": [
+    "sa",
+    "an"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 10
+   }
+  },
+  {
+   "id": "mk",
+   "name": "Hands-on craft and repair",
+   "branch": "creative",
+   "description": "Making, building and repairing by hand, such as woodwork or hairdressing.",
+   "parents": [
+    "ed",
+    "an"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 30
+   }
+  },
+  {
+   "id": "rs",
+   "name": "Research and reading",
+   "branch": "creative",
+   "description": "Reading widely, researching and drawing conclusions.",
+   "parents": [
+    "wr"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 50
+   }
+  },
+  {
+   "id": "tk",
+   "name": "Technical product knowledge",
+   "branch": "technical",
+   "description": "Understanding technical products well enough to explain and advise.",
+   "parents": [
+    "lg",
+    "da"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 70
+   }
+  },
+  {
+   "id": "sn",
+   "name": "Sales and negotiation",
+   "branch": "people",
+   "description": "Selling, negotiating and holding long relationships with buyers.",
+   "parents": [
+    "cc",
+    "pp"
+   ],
+   "layout": {
+    "level": 5,
+    "x_percent": 90
+   }
   }
  ],
  "careers": [
@@ -568,6 +637,83 @@
     "pu"
    ],
    "first_step": "Stage two short pieces for a school or community group."
+  },
+  {
+   "id": "ts",
+   "name": "Technical or scientific sales specialist",
+   "group": "other",
+   "requires": [
+    "sn",
+    "tk",
+    "cc"
+   ],
+   "first_step": "Ask an equipment supplier about part-time or consulting sales roles."
+  },
+  {
+   "id": "wi",
+   "name": "Woodwork or craft workshop leader",
+   "group": "other",
+   "requires": [
+    "mk",
+    "es",
+    "pp"
+   ],
+   "first_step": "Offer to run a one-off session at a community workshop."
+  },
+  {
+   "id": "li",
+   "name": "Library, museum or archive assistant",
+   "group": "other",
+   "requires": [
+    "rs",
+    "wr",
+    "cc"
+   ],
+   "first_step": "Volunteer at a local library, museum or archive."
+  },
+  {
+   "id": "pm",
+   "name": "Product marketing specialist",
+   "group": "other",
+   "requires": [
+    "br",
+    "wr",
+    "sn"
+   ],
+   "first_step": "Write a positioning brief for a product you know well."
+  },
+  {
+   "id": "vt",
+   "name": "Veterinary or animal care assistant",
+   "group": "other",
+   "requires": [
+    "ac",
+    "sa",
+    "cc"
+   ],
+   "first_step": "Ask a local clinic or rescue about assistant openings and certificates."
+  },
+  {
+   "id": "rc",
+   "name": "Rescue or shelter coordinator",
+   "group": "other",
+   "requires": [
+    "ac",
+    "pr",
+    "es"
+   ],
+   "first_step": "Offer to coordinate a volunteer roster at a rescue you already support."
+  },
+  {
+   "id": "bo",
+   "name": "Small business owner",
+   "group": "other",
+   "requires": [
+    "es",
+    "sn",
+    "br"
+   ],
+   "first_step": "Draft a one-page plan and test it with a first customer."
   }
  ],
  "presets": {}
