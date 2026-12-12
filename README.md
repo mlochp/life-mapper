@@ -27,3 +27,6 @@ Static site (HTML, CSS, JS). No build step for GitHub Pages.
 
 ## Before real use
 Imports are keyword-mapped and unverified: there is no issuer check yet. Data stays in the browser (localStorage). Real users, especially children, need consent, a backend, and privacy and disability-data protections.
+
+## Legal pages (drafts)
+`privacy.html` and `terms.html` are public pages linked from every footer. They are drafts for legal review: complete the highlighted `[brackets]` and make sure each statement matches what the live service really does.
