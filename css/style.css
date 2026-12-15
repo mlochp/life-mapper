@@ -76,10 +76,3 @@ ol.t{padding-left:1.2rem;margin:.3rem 0}ol.t li{margin:.4rem 0}
 @media(max-width:860px){.dash .main>*{grid-column:1/-1!important}}
 @media(min-width:861px){.g2.w32{grid-template-columns:2fr 1fr}}
 .cards{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
-/* legal pages */
-.legal{max-width:920px}.legal h2{font-size:1.05rem;margin:2rem 0 .6rem;color:var(--green)}.legal p,.legal li{max-width:75ch}
-.legal ul{padding-left:1.2rem}.legal li{margin:.35rem 0}
-.box{border:1px solid var(--pink);border-radius:8px;padding:1rem 1.2rem;margin:1rem 0;background:#242424}
-.ph{background:#3a3320;color:#f0b84a;padding:0 .25rem;border-radius:3px}
-.toc{columns:2;font-size:.85rem;padding-left:1.2rem}.toc li{margin:.2rem 0}
-@media(max-width:700px){.toc{columns:1}}
